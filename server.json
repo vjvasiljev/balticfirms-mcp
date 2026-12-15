@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "eu.balticfirms/baltic-firms",
+  "title": "Baltic Firms",
+  "description": "Companies of Lithuania, Latvia and Estonia from official registers: profiles, finances, notices",
+  "version": "1.0.1",
+  "websiteUrl": "https://www.balticfirms.eu/en/developers",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.balticfirms.eu/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "Baltic Firms API key: free at https://www.balticfirms.eu/my/; paid plans with more calls at https://www.balticfirms.eu/en/developers/plans",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

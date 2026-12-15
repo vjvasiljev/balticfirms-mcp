@@ -1,0 +1,22 @@
+{
+  "name": "baltic-firms",
+  "version": "1.0.1",
+  "description": "Company data of Lithuania, Latvia and Estonia from the official registers: search, profiles, financials, officers and owners, public money, notices.",
+  "mcpServers": {
+    "baltic-firms": {
+      "httpUrl": "https://www.balticfirms.eu/mcp",
+      "headers": {
+        "X-API-Key": "${BALTICFIRMS_API_KEY}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "Baltic Firms API key",
+      "description": "Free key at https://www.balticfirms.eu/en/developers (one per e-mail address).",
+      "envVar": "BALTICFIRMS_API_KEY",
+      "sensitive": true
+    }
+  ],
+  "contextFileName": "GEMINI.md"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "balticfirms",
+  "owner": {
+    "name": "Baltic Firms",
+    "url": "https://www.balticfirms.eu"
+  },
+  "metadata": {
+    "description": "Baltic Firms plugin for Claude Code: company data of Lithuania, Latvia and Estonia"
+  },
+  "plugins": [
+    {
+      "name": "baltic-firms",
+      "source": "./",
+      "description": "Company data of Lithuania, Latvia and Estonia from the official registers via the Baltic Firms remote MCP server.",
+      "category": "data",
+      "homepage": "https://www.balticfirms.eu/en/developers"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "baltic-firms",
+  "version": "1.0.1",
+  "description": "Company data of Lithuania, Latvia and Estonia from the official registers: search, profiles, annual financials, officers and owners, public money, notices. Remote MCP server, free API key.",
+  "author": {
+    "name": "Baltic Firms",
+    "url": "https://www.balticfirms.eu"
+  },
+  "homepage": "https://www.balticfirms.eu/en/developers",
+  "repository": "https://github.com/vjvasiljev/balticfirms-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "company-data",
+    "business-registry",
+    "lithuania",
+    "latvia",
+    "estonia",
+    "baltic",
+    "kyc"
+  ],
+  "privacyPolicyUrl": "https://www.balticfirms.eu/en/privacy",
+  "icon": ".claude-plugin/icon.png"
+}

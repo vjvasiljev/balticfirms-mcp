@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "baltic-firms": {
+      "type": "http",
+      "url": "https://www.balticfirms.eu/mcp",
+      "headers": {
+        "X-API-Key": "${BALTICFIRMS_API_KEY}"
+      }
+    }
+  }
+}

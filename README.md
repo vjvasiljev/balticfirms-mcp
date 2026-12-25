@@ -1,4 +1,6 @@
 # Baltic Firms MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-vjvasiljev-balticfirms-mcp-7450a5cd/badge.svg)](https://www.tensorblock.co/mcp/servers/github-vjvasiljev-balticfirms-mcp-7450a5cd)
+
 
 Company data of Lithuania, Latvia and Estonia from the official registers, for AI agents. This repository holds the connection files for the remote [Baltic Firms](https://www.balticfirms.eu) MCP server: a Claude Code plugin, a Gemini CLI extension, an Agent Skill and the MCP Registry manifest. The server itself runs at Baltic Firms; there is nothing to install or host.
 
